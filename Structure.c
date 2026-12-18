@@ -23,7 +23,7 @@ int main()
 	strcpy(s2.dob,"28/12/2007");
 	
 	
-	printf("%lli \n%s \n%s\n",s1.regno,s1.name,s1.dob);
+	printf("%lli \n%s \n%s\n\n",s1.regno,s1.name,s1.dob);
 	printf("%lli \n%s \n%s",s2.regno,s2.name,s2.dob);
 	
    
