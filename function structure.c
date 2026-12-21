@@ -11,14 +11,14 @@ void displaystudent(struct student s)
 {
     printf("STUDENT DETAIL:\n");
    printf("ID: %d\n",s.id);
-   printf("NAME: %S\n",s.name);
+   printf("NAME: %s\n",s.name);
    printf("MARK: %2f\n",s.mark);
    
 }
 
 int main() {
    struct student s1 = {
-       101,"Arun",89.0
+       101,"priya",89.0
    };
   displaystudent(s1);
   
