@@ -16,7 +16,7 @@ int main()
    s.result.grade='A';
    printf("ID: %d\n",s.id);
    printf("MARK: %d\n",s.result.marks);
-   printf("GRADE: %s\n",s.result.grade);
+   printf("GRADE: %c\n",s.result.grade);
     
    
 
