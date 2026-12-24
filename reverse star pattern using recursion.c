@@ -1,26 +1,27 @@
 #include <stdio.h>
 
 int main() {
-  void pattern(int n,int i,int j)
+    
+ void pattern(int n,int i,int j)
   {
       if(i>n){
       return ;
   }
   if(j>=i)
   {
-      printf("*");
+      printf("* ");
   
   pattern(n,i,j-1);
   }
   else 
    {
       printf("\n");
-      pattern(n,i+1,5);
+      pattern(n,i+1,n);
    } 
    }
-    int num;
-    scanf("%d",&num);
-    pattern(num,1,5);
+    int n;
+    scanf("%d",&n);
+    pattern(n,1,n);
     
 
 
